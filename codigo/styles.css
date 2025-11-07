@@ -1,0 +1,40 @@
+body {
+  background-color: #bfbfbf;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+nav {
+  background-color: #3d3d3d;
+}
+
+nav a {
+  color: white !important;
+  cursor: pointer;
+}
+
+nav .nav-link.active {
+  background-color: #555;
+  border-radius: 5px;
+}
+
+.container-section {
+  margin-top: 40px;
+  display: none;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.active-section {
+  display: block;
+}
+
+footer {
+  margin-top: 60px;
+  text-align: center;
+  color: #555;
+  padding-bottom: 20px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
